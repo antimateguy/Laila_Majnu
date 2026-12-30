@@ -16,9 +16,9 @@
     "test:tools": "vitest run --root tools"
   },
   "devDependencies": {
-    "ajv": "8.20.0",
+    "ajv": "8.21.0",
     "ajv-formats": "3.0.1",
     "json-schema-to-typescript": "16.0.0",
-    "vitest": "5.0.5"
+    "vitest": "5.1.2"
   }
 }
